@@ -1,0 +1,5 @@
+httpx>=0.27
+spidev>=3.6
+gpiozero>=2.0
+lgpio>=0.2
+python-dotenv>=1.0
