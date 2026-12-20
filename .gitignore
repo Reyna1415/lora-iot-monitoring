@@ -1,0 +1,16 @@
+# Configuración de VS Code
+.vscode/*
+!.vscode/extensions.json
+
+# Archivos del sistema (Windows / OneDrive / macOS)
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Python (aplica a rpi_gateway e iot_lora_app)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.vscode/
